@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Spotlight - Premium Stay in Dera</title>
+    <meta name="description" content="Welcome to Hotel Spotlight, the best affordable luxury hotel in Islampur, Dera, West Bengal. Enjoy clean rooms, excellent service, and comfortable stays near Digha.">
+    <meta name="keywords" content="Hotel in Dera West Bengal, Best hotel in Islampur Dera, Affordable hotel near Digha, Hotel Spotlight">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="#home" class="logo">
+                <i class="fas fa-hotel"></i> Hotel Spotlight
+            </a>
+            <nav id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#rooms" class="nav-link">Rooms</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="tel:+917602318949" class="btn btn-outline nav-btn"><i class="fas fa-phone"></i> Call Now</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Parallax -->
+    <section id="home" class="hero parallax">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container reveal fade-up">
+            <h1 class="hero-title">Experience True Luxury</h1>
+            <p class="hero-subtitle">The finest stay in Islampur, Dera. Premium comfort, unforgettable memories.</p>
+            
+            <!-- Booking Engine UI -->
+            <div class="booking-bar" data-tilt data-tilt-glare data-tilt-max-glare="0.3" data-tilt-max="5" data-tilt-speed="400">
+                <form class="booking-form" onsubmit="event.preventDefault(); alert('Redirecting to secure booking engine...');">
+                    <div class="booking-field">
+                        <label><i class="fas fa-calendar-alt"></i> Check-in</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="booking-field">
+                        <label><i class="fas fa-calendar-check"></i> Check-out</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="booking-field">
+                        <label><i class="fas fa-user"></i> Guests</label>
+                        <select>
+                            <option>1 Adult</option>
+                            <option selected>2 Adults</option>
+                            <option>2 Adults, 1 Child</option>
+                            <option>Family (4+)</option>
+                        </select>
+                    </div>
+                    <div class="booking-field">
+                        <label><i class="fas fa-door-open"></i> Rooms</label>
+                        <select>
+                            <option selected>1 Room</option>
+                            <option>2 Rooms</option>
+                            <option>3+ Rooms</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary booking-btn">Check Availability</button>
+                </form>
+            </div>
+
+            <div class="highlights reveal fade-up delay-2">
+                <div class="highlight-item"><i class="fas fa-star"></i> 5-Star Quality</div>
+                <div class="highlight-item"><i class="fas fa-swimmer"></i> Premium Pool</div>
+                <div class="highlight-item"><i class="fas fa-map-marker-alt"></i> Heart of Dera</div>
+                <div class="highlight-item"><i class="fas fa-wine-glass-alt"></i> Fine Dining</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container section-container">
+            <div class="about-content reveal slide-right">
+                <h2 class="section-title">A Heritage of Hospitality</h2>
+                <div class="title-underline"></div>
+                <p>Located in the vibrant center of Islampur, Dera, West Bengal, <strong>Hotel Spotlight</strong> is a beacon of modern luxury mixed with traditional warmth. We pride ourselves on creating a breathtaking environment whether you are travelling for business or a relaxing getaway near Digha.</p>
+                <p>From our meticulously designed suites to our world-class room service, every aspect of your stay is curated to perfection.</p>
+                <h3 class="subtitle">Why Choose Us?</h3>
+                <ul class="features-list">
+                    <li><i class="fas fa-check-circle"></i> Prime Location near Digha</li>
+                    <li><i class="fas fa-check-circle"></i> 24/7 Dedicated Concierge</li>
+                    <li><i class="fas fa-check-circle"></i> Best Price Guarantee</li>
+                    <li><i class="fas fa-check-circle"></i> High-Speed Fiber WiFi</li>
+                </ul>
+            </div>
+            <div class="about-image reveal slide-left" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-perspective="1000">
+                <img src="https://images.unsplash.com/photo-1542314831-c6a4d27eceb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Hotel Spotlight Luxury Lobby">
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms & Pricing Section -->
+    <section id="rooms" class="rooms section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center reveal fade-up">Exquisite Rooms</h2>
+            <div class="title-underline center-underline reveal fade-up"></div>
+            <p class="section-desc text-center reveal fade-up">Relax in our carefully designed rooms equipped with premium amenities and breathtaking views.</p>
+            
+            <div class="grid-3">
+                <!-- Room 1 -->
+                <div class="room-card reveal fade-up delay-1" data-tilt data-tilt-glare data-tilt-max-glare="0.5" data-tilt-max="15">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Single Room">
+                        <div class="room-price">₹1,200<span>/night</span></div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Standard Single Room</h3>
+                        <p>Perfect for solo travelers offering essential, pristine comfort and absolute quiet.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> 1 Premium Single Bed</li>
+                            <li><i class="fas fa-fan"></i> Ventilation</li>
+                            <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                            <li><i class="fas fa-shower"></i> Attached Bath</li>
+                        </ul>
+                        <button class="btn btn-outline-dark btn-block" onclick="alert('Proceeding to checkout...')">Book This Room</button>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card reveal fade-up delay-2" data-tilt data-tilt-glare data-tilt-max-glare="0.5" data-tilt-max="15">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Double Room">
+                        <div class="room-price">₹2,000<span>/night</span></div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Classic Double Room</h3>
+                        <p>Ideal for couples with upgraded amenities, ambient lighting, and elegant decor.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> 1 Queen Bed</li>
+                            <li><i class="fas fa-snowflake"></i> Air Conditioned</li>
+                            <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                            <li><i class="fas fa-tv"></i> Smart TV</li>
+                        </ul>
+                        <button class="btn btn-outline-dark btn-block" onclick="alert('Proceeding to checkout...')">Book This Room</button>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card reveal fade-up delay-3" data-tilt data-tilt-glare data-tilt-max-glare="0.5" data-tilt-max="15">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Deluxe Room">
+                        <div class="room-price">₹3,500<span>/night</span></div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Presidential Suite</h3>
+                        <p>Spacious, ultra-luxurious room for the ultimate lavish, relaxing experience.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> 1 King Bed</li>
+                            <li><i class="fas fa-snowflake"></i> Climate Control</li>
+                            <li><i class="fas fa-concierge-bell"></i> 24/7 Room Service</li>
+                            <li><i class="fas fa-wine-bottle"></i> Mini Bar</li>
+                        </ul>
+                        <button class="btn btn-outline-dark btn-block" onclick="alert('Proceeding to checkout...')">Book This Room</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section (Combined Testimonials and Comment Form) -->
+    <section id="reviews" class="reviews-section parallax">
+        <div class="reviews-overlay"></div>
+        <div class="container relative-z">
+            <h2 class="section-title text-center text-white reveal fade-up">Guest Stories & Reviews</h2>
+            <div class="title-underline center-underline bg-white reveal fade-up"></div>
+            
+            <div class="grid-3 testimonials-grid">
+                <div class="testimonial-card reveal fade-up delay-1" data-tilt data-tilt-max="20">
+                    <div class="guest-profile">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Rahul G.">
+                        <div>
+                            <h4>Rahul G.</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Exceptional stay! The rooms were incredibly clean, the 3D-like interior designs blew my mind, and the staff was so welcoming. Massive value for money."</p>
+                </div>
+                
+                <div class="testimonial-card reveal fade-up delay-2" data-tilt data-tilt-max="20">
+                    <div class="guest-profile">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Sneha M.">
+                        <div>
+                            <h4>Sneha M.</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"The location is perfect and very peaceful. We stayed in the presidential suite and the bed felt like an absolute cloud. Highly recommended!"</p>
+                </div>
+                
+                <div class="testimonial-card reveal fade-up delay-3" data-tilt data-tilt-max="20">
+                    <div class="guest-profile">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Amit P.">
+                        <div>
+                            <h4>Amit P.</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"The best hotel near Digha, hands down. The fine dining restaurant downstairs is phenomenal and booking online was incredibly easy."</p>
+                </div>
+            </div>
+
+            <!-- Add Comment/Review Form -->
+            <div class="review-form-box reveal fade-up">
+                <h3>Submit Your Experience</h3>
+                <form id="review-form" class="review-form" onsubmit="event.preventDefault(); alert('Thank you! Your review has been submitted for moderation.'); this.reset();">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" required>
+                        <select required>
+                            <option value="">Rate your stay...</option>
+                            <option value="5">⭐⭐⭐⭐⭐ - Excellent</option>
+                            <option value="4">⭐⭐⭐⭐ - Good</option>
+                            <option value="3">⭐⭐⭐ - Okay</option>
+                            <option value="2">⭐⭐ - Poor</option>
+                            <option value="1">⭐ - Terrible</option>
+                        </select>
+                    </div>
+                    <textarea rows="3" placeholder="Tell us about your experience..." required></textarea>
+                    <button type="submit" class="btn btn-primary">Post Review</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (3D Grid) -->
+    <section id="gallery" class="gallery section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center reveal fade-up">Visual Experience</h2>
+            <div class="title-underline center-underline reveal fade-up"></div>
+            <p class="section-desc text-center reveal fade-up">Take a 3D visual tour of our world-class facilities. (Hover to interact)</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item reveal fade-up" data-tilt data-tilt-glare data-tilt-max-glare="0.8" data-tilt-scale="1.05">
+                    <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Resort Pool area">
+                </div>
+                <div class="gallery-item reveal fade-up delay-1" data-tilt data-tilt-glare data-tilt-max-glare="0.8" data-tilt-scale="1.05">
+                    <img src="https://images.unsplash.com/photo-1517840901100-8179e982acb7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Luxury Lounge">
+                </div>
+                <div class="gallery-item reveal fade-up delay-2" data-tilt data-tilt-glare data-tilt-max-glare="0.8" data-tilt-scale="1.05">
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c0d120a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Fine Dining">
+                </div>
+                <div class="gallery-item reveal fade-up delay-3" data-tilt data-tilt-glare data-tilt-max-glare="0.8" data-tilt-scale="1.05">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Spa and Wellness">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title text-center reveal fade-up">Contact & Location</h2>
+            <div class="title-underline center-underline reveal fade-up"></div>
+            
+            <div class="contact-container">
+                <div class="contact-info reveal slide-right">
+                    <h3>Get In Touch</h3>
+                    <p>Have a special request or want to make a large group reservation? Reach out to us directly!</p>
+                    
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Islampur, Dera, West Bengal,<br>India - 721455</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Phone (24/7)</h4>
+                            <p><a href="tel:+917602318949">+91 7602318949</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Desk</h4>
+                            <p><a href="mailto:info@hotelspotlight.in">info@hotelspotlight.in</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container reveal slide-left" data-tilt data-tilt-max="5" data-tilt-glare data-tilt-max-glare="0.2">
+                    <form id="contact-form" class="contact-form" onsubmit="event.preventDefault(); alert('Message successfully sent! Our team will contact you soon.'); this.reset();">
+                        <h3>Send an Inquiry</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Your Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Your Message or Special Request" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Map Embed -->
+            <div class="map-container reveal fade-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14732.339589335687!2d87.67499616058097!3d21.725916972031307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a032d80d285b0d9%3A0xea8a5b4c10a300dc!2sIslampur%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1711200000000!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content reveal fade-up">
+            <div class="footer-brand">
+                <h2><i class="fas fa-hotel"></i> Hotel Spotlight</h2>
+                <p>Your premium, fully-amenitized stay destination in Islampur, Dera. Step into 3D luxury.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Our Heritage</a></li>
+                    <li><a href="#rooms">Room Selection & Booking</a></li>
+                    <li><a href="#gallery">3D Gallery Tour</a></li>
+                    <li><a href="#reviews">Guest Experiences</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2024 Hotel Spotlight V2. All Rights Reserved. Designed for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/917602318949" class="float-btn whatsapp-btn" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="tel:+917602318949" class="float-btn call-btn-mobile" title="Call Now">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <!-- Scripts -->
+    <!-- Vanilla Tilt for 3D Interactive Card effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
